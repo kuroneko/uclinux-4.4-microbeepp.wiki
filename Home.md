@@ -1,9 +1,9 @@
 # ucLinux on the Microbee Premium Plus
 
 ## Using the Port
-* BuildingTheDistribution
-* WritingSoftwareForUclinux
+* [[Building The Distribution]]
+* [[Writing Software For uCLinux]]
 
 ## About the System
-* HardwareNotes
+* [[Premium Plus Hardware Notes]]
 
