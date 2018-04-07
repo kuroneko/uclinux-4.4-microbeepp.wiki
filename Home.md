@@ -6,4 +6,5 @@
 
 ## About the System
 * [[Premium Plus Hardware Notes]]
+* [[Microbee Keyboard]]
 
